@@ -43,7 +43,7 @@
     "sharding",
     "modular"
   ],
-  "author": "itsfizys",
+  "author": "shinoholic",
   "license": "MIT",
   "dependencies": {
     "discord.js": "^14.25.1",

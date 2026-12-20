@@ -1,6 +1,6 @@
 # Typescript-Handler
 
-A production-ready Discord.js bot handler written in **TypeScript** — rewritten from [bre4d777/handler](https://github.com/bre4d777/handler) (JavaScript) by **itsfizys**.
+A production-ready Discord.js bot handler written in **TypeScript** — rewritten from [bre4d777/handler](https://github.com/bre4d777/handler) (JavaScript) by **shinoholic**.
 
 **Support Server:** [discord.gg/aerox](https://discord.gg/aerox)
 
@@ -213,4 +213,4 @@ Run the `.slash` command in Discord (owner only). It will:
 ## Credits
 
 - Original JS handler: [bre4d777/handler](https://github.com/bre4d777/handler)
-- TypeScript rewrite: **itsfizys**
+- TypeScript rewrite: **shinoholic**

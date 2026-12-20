@@ -19,7 +19,7 @@ const commonConfig = {
                 supportServer: 'https://discord.gg/aerox',
                 invite: 'https://discord.com/oauth2/authorize?client_id=1277525844319014955&permissions=4820258979704064&integration_type=0&scope=bot+applications.commands',
         },
-        watermark: 'coded by itsfizys',
+        watermark: 'coded by shinoholic',
         version: '1.1.0',
 };
 
